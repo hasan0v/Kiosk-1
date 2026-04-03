@@ -1,0 +1,40 @@
+{
+    "structure": [
+        {"id": "fakulte", "icon": "fa-university", "value": 16, "name": "Fakültə", "description": ""},
+        {"id": "kafedra", "icon": "fa-chalkboard-teacher", "value": 116, "name": "Kafedra", "description": ""},
+        {"id": "elmi_tedqiqat_institutu", "icon": "fa-flask", "value": 2, "name": "Elmi-tədqiqat institutu", "description": ""},
+        {"id": "elmi_tedqiqat_merkezi", "icon": "fa-building", "value": 8, "name": "Elmi-tədqiqat mərkəzi", "description": ""},
+        {"id": "elmi_texniki_yaradicilik", "icon": "fa-lightbulb", "value": 1, "name": "Elmi-texniki yaradıcılıq mərkəzi", "description": ""},
+        {"id": "beynelxalq_institut", "icon": "fa-globe", "value": 5, "name": "Beynəlxalq institut və mərkəz", "description": ""},
+        {"id": "tedris_laboratoriyasi", "icon": "fa-vials", "value": 21, "name": "Tədris laboratoriyası", "description": ""},
+        {"id": "elmi_kitabxana", "icon": "fa-book-open", "value": 1, "name": "Elmi kitabxana", "description": "Əyani və elektron mənbələr"},
+        {"id": "muzey", "icon": "fa-landmark", "value": 5, "name": "Muzey", "description": ""},
+        {"id": "kafedra_filiali", "icon": "fa-code-branch", "value": 13, "name": "Kafedra filialı", "description": ""},
+        {"id": "filial", "icon": "fa-map-marker-alt", "value": 1, "name": "Filial", "description": ""},
+        {"id": "kollec", "icon": "fa-graduation-cap", "value": 1, "name": "Kollec", "description": ""},
+        {"id": "lisey", "icon": "fa-star", "value": 1, "name": "Lisey", "description": ""},
+        {"id": "xususi_otaqlar", "icon": "fa-door-open", "value": 8, "name": "Xüsusi otaqlar", "description": "Elm-tədris-istehsalat"},
+        {"id": "nesr_evi", "icon": "fa-newspaper", "value": 1, "name": "Nəşr Evi", "description": ""},
+        {"id": "tedris_tecrube_istirahət", "icon": "fa-umbrella-beach", "value": 1, "name": "Tədris, təcrübə və istirahət mərkəzi", "description": ""},
+        {"id": "tedris_tecrube_bazasi", "icon": "fa-flask", "value": 1, "name": "Tədris-təcrübə bazası", "description": ""},
+        {"id": "telebe_seherciyiT", "icon": "fa-city", "value": 1, "name": "Tələbə şəhərciyi", "description": ""}
+    ],
+    "specialties": {
+        "bakalavriatura": {"value": 75, "name": "Bakalavriatura ixtisas"},
+        "magistratura": {"value": 243, "name": "Magistratura ixtisaslaşma"},
+        "doktorantura": {"value": 123, "name": "Doktorantura ixtisas"}
+    },
+    "staff": {
+        "eməkdas": {"value": 3000, "suffix": "+", "name": "Əməkdaş"},
+        "professor_muellim": {"value": 1500, "suffix": "+", "name": "Professor-müəllim heyəti"}
+    },
+    "students": {
+        "umumi": {"value": 28000, "suffix": "+", "name": "Ümumi təhsilalan"},
+        "bakalavriat": {"value": 22500, "suffix": "+", "name": "Bakalavriat"},
+        "magistrant": {"value": 2200, "suffix": "+", "name": "Magistrant"},
+        "doktorant": {"value": 550, "suffix": "+", "name": "Doktorant"},
+        "qazax_filiali": {"value": 1700, "suffix": "+", "name": "Qazax filialı"},
+        "kollec": {"value": 1300, "suffix": "+", "name": "Kollec"},
+        "lisey": {"value": 600, "suffix": "+", "name": "Lisey"}
+    }
+}

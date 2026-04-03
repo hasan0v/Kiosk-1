@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Korpuslar haqqında - Bakı Dövlət Universiteti</title>
+    <link rel="icon" type="image/png" href="static/images/bdu-logo.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/fontawesome.min.css">
+    <style>
+        /* Korpus Page Specific Styles */
+        .korpus-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 40px 60px;
+        }
+
+        .korpus-tabs {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .korpus-tab {
+            padding: 20px 40px;
+            background: rgba(255, 255, 255, 0.95);
+            color: #1a3a5c;
+            border: 3px solid #1a3a5c;
+            border-radius: 15px;
+            font-size: 1.1em;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .korpus-tab:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .korpus-tab.active {
+            background: linear-gradient(135deg, #1a3a5c, #2c5282);
+            color: #fff;
+            border-color: transparent;
+        }
+
+        .korpus-tab .tab-number {
+            width: 35px;
+            height: 35px;
+            background: #d4af37;
+            color: #1a3a5c;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 1.1em;
+        }
+
+        .korpus-tab.active .tab-number {
+            background: #d4af37;
+            color: #1a3a5c;
+        }
+
+        .korpus-content {
+            display: none;
+        }
+
+        .korpus-content.active {
+            display: block;
+            animation: fadeIn 0.4s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .korpus-hero {
+            background: linear-gradient(135deg, #1a3a5c 0%, #2c5282 100%);
+            padding: 40px;
+            border-radius: 20px;
+            margin-bottom: 40px;
+            color: #fff;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .korpus-hero::before {
+            content: '';
+            position: absolute;
+            top: -50px;
+            right: -50px;
+            width: 200px;
+            height: 200px;
+            background: rgba(212, 175, 55, 0.1);
+            border-radius: 50%;
+        }
+
+        .korpus-hero h2 {
+            font-size: 2.2em;
+            margin-bottom: 15px;
+            color: #d4af37;
+        }
+
+        .korpus-hero p {
+            font-size: 1.2em;
+            opacity: 0.95;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+
+        .faculty-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        .faculty-card {
+            background: #fff;
+            border-radius: 20px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .faculty-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+        }
+
+        .faculty-card-header {
+            background: linear-gradient(135deg, #1a3a5c, #2c5282);
+            padding: 25px;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .faculty-icon {
+            width: 60px;
+            height: 60px;
+            background: rgba(212, 175, 55, 0.2);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8em;
+            color: #d4af37;
+        }
+
+        .faculty-card-header h3 {
+            font-size: 1.3em;
+            margin: 0;
+            flex: 1;
+        }
+
+        .faculty-card-body {
+            padding: 25px;
+        }
+
+        .faculty-card-body p {
+            color: #444;
+            line-height: 1.8;
+            font-size: 1em;
+            margin: 0;
+        }
+
+        .faculty-details {
+            display: none;
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+        }
+
+        .faculty-card.expanded .faculty-details {
+            display: block;
+        }
+
+        .faculty-stats {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+
+        .faculty-stat {
+            background: #f5f7fa;
+            padding: 12px 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .faculty-stat-value {
+            font-size: 1.5em;
+            font-weight: 700;
+            color: #1a3a5c;
+        }
+
+        .faculty-stat-label {
+            font-size: 0.85em;
+            color: #666;
+        }
+
+        .korpus-info-box {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.1), rgba(26, 58, 92, 0.1));
+            padding: 30px;
+            border-radius: 15px;
+            border-left: 5px solid #d4af37;
+            margin-top: 30px;
+        }
+
+        .korpus-info-box h4 {
+            color: #1a3a5c;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+
+        .korpus-info-box p {
+            color: #444;
+            line-height: 1.8;
+        }
+
+        .expand-btn {
+            background: #d4af37;
+            color: #1a3a5c;
+            border: none;
+            padding: 8px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            margin-top: 15px;
+        }
+
+        .expand-btn:hover {
+            background: #1a3a5c;
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="page active">
+        <div class="page-header">
+            <button class="back-button" onclick="window.location.href='index.html'">
+                <i class="fas fa-arrow-left"></i> Ana Səhifə
+            </button>
+            <h2>Korpuslar haqqında</h2>
+        </div>
+
+        <div class="korpus-container">
+            <!-- Korpus Selection Tabs -->
+            <div class="korpus-tabs">
+                <button class="korpus-tab active" onclick="showKorpus(0)">
+                    <span class="tab-number">0</span>
+                    <span>Əsas tədris binası</span>
+                </button>
+                <button class="korpus-tab" onclick="showKorpus(1)">
+                    <span class="tab-number">1</span>
+                    <span>1-ci Korpus</span>
+                </button>
+                <button class="korpus-tab" onclick="showKorpus(2)">
+                    <span class="tab-number">2</span>
+                    <span>2-ci Korpus</span>
+                </button>
+                <button class="korpus-tab" onclick="showKorpus(3)">
+                    <span class="tab-number">3</span>
+                    <span>3-cü Korpus</span>
+                </button>
+            </div>
+
+            <!-- Korpus 0 - Əsas tədris binası (Təbiət Elmləri) -->
+            <div id="korpus-0" class="korpus-content active">
+                <div class="korpus-hero">
+                    <h2><i class="fas fa-building"></i> Əsas tədris binası</h2>
+                    <p>Bakı Dövlət Universitetinin tarixi əsas binası - Təbiət elmləri fakültələrinin mərkəzi. 1936-cı
+                        ildə tikilmiş bu möhtəşəm bina universitetin simvoluna çevrilmişdir.</p>
+                </div>
+
+                <div class="faculty-grid" id="faculty-grid-0">
+                    <!-- Faculties will be populated by JavaScript -->
+                </div>
+
+                <div class="korpus-info-box">
+                    <h4><i class="fas fa-info-circle"></i> Korpus haqqında</h4>
+                    <p>Əsas tədris binası BDU-nun ən qədim və ən böyük tədris binasıdır. Burada əsasən təbiət elmləri -
+                        fizika, kimya, biologiya və coğrafiya fakültələri yerləşir. Korpusda müasir laboratoriyalar,
+                        tədqiqat mərkəzləri və auditoriyalar fəaliyyət göstərir.</p>
+                </div>
+            </div>
+
+            <!-- Korpus 1 - 1-ci Korpus (Humanitar Elmlər I) -->
+            <div id="korpus-1" class="korpus-content">
+                <div class="korpus-hero" style="background: linear-gradient(135deg, #2c5282 0%, #3182ce 100%);">
+                    <h2><i class="fas fa-building"></i> 1-ci Korpus</h2>
+                    <p>Humanitar elmlər fakültələrinin mərkəzi - Filologiya, Tarix və Jurnalistika. Azərbaycan dilinin,
+                        ədəbiyyatının və mədəniyyətinin öyrənildiyi mühüm tədris binası.</p>
+                </div>
+
+                <div class="faculty-grid" id="faculty-grid-1">
+                    <!-- Faculties will be populated by JavaScript -->
+                </div>
+
+                <div class="korpus-info-box">
+                    <h4><i class="fas fa-info-circle"></i> Korpus haqqında</h4>
+                    <p>1-ci korpus humanitar elmlərin öyrənildiyi əsas məkandır. Burada Azərbaycan dili və ədəbiyyatı,
+                        xarici dillər, tarix və jurnalistika sahəsində mütəxəssislər yetişdirilir. Korpusda zəngin
+                        kitabxana fondu və tədqiqat şöbələri fəaliyyət göstərir.</p>
+                </div>
+            </div>
+
+            <!-- Korpus 2 - 2-ci Korpus (Humanitar Elmlər II) -->
+            <div id="korpus-2" class="korpus-content">
+                <div class="korpus-hero" style="background: linear-gradient(135deg, #285e61 0%, #319795 100%);">
+                    <h2><i class="fas fa-building"></i> 2-ci Korpus</h2>
+                    <p>Sosial və humanitar elmlər kompleksi - Hüquq, İqtisadiyyat və Beynəlxalq münasibətlər
+                        fakültələri. Gələcəyin hüquqşünas və iqtisadçılarının hazırlandığı mərkəz.</p>
+                </div>
+
+                <div class="faculty-grid" id="faculty-grid-2">
+                    <!-- Faculties will be populated by JavaScript -->
+                </div>
+
+                <div class="korpus-info-box">
+                    <h4><i class="fas fa-info-circle"></i> Korpus haqqında</h4>
+                    <p>2-ci korpusda sosial elmlər sahəsində təhsil verilir. Hüquq, iqtisadiyyat, beynəlxalq
+                        münasibətlər və sosial iş fakültələri burada yerləşir. Müasir konfrans zalları və mühazirə
+                        otaqları tələbələrin xidmətindədir.</p>
+                </div>
+            </div>
+
+            <!-- Korpus 3 - 3-cü Korpus (Dəqiq Elmlər) -->
+            <div id="korpus-3" class="korpus-content">
+                <div class="korpus-hero" style="background: linear-gradient(135deg, #553c9a 0%, #805ad5 100%);">
+                    <h2><i class="fas fa-building"></i> 3-cü Korpus</h2>
+                    <p>Dəqiq elmlər və informasiya texnologiyaları mərkəzi - Riyaziyyat, Tətbiqi riyaziyyat, Kibernetika
+                        və İnformasiya texnologiyaları. Gələcəyin IT mütəxəssislərinin hazırlandığı innovativ məkan.</p>
+                </div>
+
+                <div class="faculty-grid" id="faculty-grid-3">
+                    <!-- Faculties will be populated by JavaScript -->
+                </div>
+
+                <div class="korpus-info-box">
+                    <h4><i class="fas fa-info-circle"></i> Korpus haqqında</h4>
+                    <p>3-cü korpus BDU-nun ən müasir tədris binasıdır. Burada riyaziyyat, tətbiqi riyaziyyat, kompüter
+                        elmləri və informasiya texnologiyaları sahəsində kadrlar hazırlanır. TETYM, kompüter
+                        laboratoriyaları və innovasiya mərkəzləri bu korpusda yerləşir.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ====================================
+        // KORPUS DATA - Change numbers here to update entire page
+        // ====================================
+        const korpusData = {
+            // Korpus 0 - Əsas tədris binası (Təbiət Elmləri)
+            0: {
+                name: "Əsas tədris binası",
+                description: "Təbiət Elmləri fakültələri",
+                faculties: [
+                    {
+                        name: "Fizika fakültəsi",
+                        icon: "fa-atom",
+                        description: "Fizika elminin müxtəlif sahələrində - nəzəri fizika, eksperimental fizika, optika, kvant mexanikası və yarımkeçiricilər fizikası üzrə mütəxəssislər hazırlanır.",
+                        departments: ["Ümumi fizika", "Nəzəri fizika", "Optika və molekulyar fizika", "Yarımkeçiricilər fizikası"],
+                        students: 850,
+                        professors: 45
+                    },
+                    {
+                        name: "Kimya fakültəsi",
+                        icon: "fa-flask",
+                        description: "Kimya elminin fundamental və tətbiqi sahələri - üzvi kimya, qeyri-üzvi kimya, analitik kimya və fiziki kimya üzrə kadrlar yetişdirilir.",
+                        departments: ["Üzvi kimya", "Qeyri-üzvi kimya", "Analitik kimya", "Fiziki və kolloid kimya"],
+                        students: 720,
+                        professors: 38
+                    },
+                    {
+                        name: "Biologiya fakültəsi",
+                        icon: "fa-dna",
+                        description: "Canlı aləmin öyrənilməsi - botanika, zoologiya, mikrobiologiya, genetika və biokimya sahələrində elmi kadrlar hazırlanır.",
+                        departments: ["Botanika", "Zoologiya", "Mikrobiologiya", "Biokimya və biotexnologiya", "Genetika"],
+                        students: 680,
+                        professors: 42
+                    },
+                    {
+                        name: "Geologiya fakültəsi",
+                        icon: "fa-mountain",
+                        description: "Yer elmləri sahəsində mütəxəssislər - geologiya, geofizika, hidrogeologiya və faydalı qazıntıların axtarışı üzrə kadrlar yetişdirilir.",
+                        departments: ["Ümumi geologiya", "Geofizika", "Hidrogeologiya", "Faydalı qazıntılar"],
+                        students: 520,
+                        professors: 32
+                    },
+                    {
+                        name: "Coğrafiya fakültəsi",
+                        icon: "fa-globe-americas",
+                        description: "Fiziki və iqtisadi coğrafiya, ekologiya, kartoqrafiya və coğrafi informasiya sistemləri sahəsində mütəxəssislər hazırlanır.",
+                        departments: ["Fiziki coğrafiya", "İqtisadi coğrafiya", "Ekologiya", "Kartoqrafiya və GİS"],
+                        students: 580,
+                        professors: 35
+                    }
+                ]
+            },
+
+            // Korpus 1 - 1-ci Korpus (Humanitar Elmlər I)
+            1: {
+                name: "1-ci Korpus",
+                description: "Humanitar Elmlər fakültələri - I",
+                faculties: [
+                    {
+                        name: "Filologiya fakültəsi",
+                        icon: "fa-book-open",
+                        description: "Azərbaycan dili və ədəbiyyatı, dilçilik, ədəbiyyatşünaslıq və folklor sahəsində yüksək ixtisaslı mütəxəssislər hazırlanır.",
+                        departments: ["Azərbaycan dilçiliyi", "Azərbaycan ədəbiyyatı", "Dünya ədəbiyyatı", "Folklor"],
+                        students: 920,
+                        professors: 52
+                    },
+                    {
+                        name: "Tarix fakültəsi",
+                        icon: "fa-landmark",
+                        description: "Azərbaycan tarixi, dünya tarixi, arxeologiya və etnoqrafiya sahəsində elmi kadrlar yetişdirilir.",
+                        departments: ["Azərbaycan tarixi", "Ümumi tarix", "Arxeologiya və etnoqrafiya", "Tarix nəzəriyyəsi"],
+                        students: 780,
+                        professors: 48
+                    },
+                    {
+                        name: "Jurnalistika fakültəsi",
+                        icon: "fa-newspaper",
+                        description: "Media və kütləvi kommunikasiya sahəsində peşəkar kadrlar - jurnalistlər, redaktorlar və media menecerləri hazırlanır.",
+                        departments: ["Mətbuat tarixi və nəzəriyyəsi", "Teleraidio jurnalistikası", "İnternet jurnalistikası", "İctimai əlaqələr"],
+                        students: 650,
+                        professors: 35
+                    },
+                    {
+                        name: "Xarici dillər fakültəsi",
+                        icon: "fa-language",
+                        description: "İngilis, alman, fransız və digər Avropa dilləri üzrə tərcüməçi və dil mütəxəssisləri hazırlanır.",
+                        departments: ["İngilis dili", "Alman dili", "Fransız dili", "Roman-german filologiyası"],
+                        students: 1100,
+                        professors: 58
+                    },
+                    {
+                        name: "Şərqşünaslıq fakültəsi",
+                        icon: "fa-mosque",
+                        description: "Şərq ölkələrinin dili, ədəbiyyatı, tarixi və mədəniyyəti sahəsində mütəxəssislər yetişdirilir.",
+                        departments: ["Ərəb filologiyası", "Fars filologiyası", "Türk filologiyası", "Şərq tarixi"],
+                        students: 480,
+                        professors: 28
+                    }
+                ]
+            },
+
+            // Korpus 2 - 2-ci Korpus (Humanitar Elmlər II - Sosial)
+            2: {
+                name: "2-ci Korpus",
+                description: "Sosial Elmlər fakültələri",
+                faculties: [
+                    {
+                        name: "Hüquq fakültəsi",
+                        icon: "fa-balance-scale",
+                        description: "Konstitusiya hüququ, mülki hüquq, cinayət hüququ və beynəlxalq hüquq sahəsində yüksək ixtisaslı hüquqşünaslar hazırlanır.",
+                        departments: ["Konstitusiya hüququ", "Mülki hüquq", "Cinayət hüququ", "Beynəlxalq hüquq"],
+                        students: 1200,
+                        professors: 62
+                    },
+                    {
+                        name: "İqtisadiyyat fakültəsi",
+                        icon: "fa-chart-line",
+                        description: "İqtisadi nəzəriyyə, maliyyə, mühasibat və marketinq sahəsində peşəkar iqtisadçılar yetişdirilir.",
+                        departments: ["İqtisadi nəzəriyyə", "Maliyyə", "Mühasibat uçotu", "Marketinq"],
+                        students: 980,
+                        professors: 55
+                    },
+                    {
+                        name: "Beynəlxalq münasibətlər fakültəsi",
+                        icon: "fa-globe",
+                        description: "Diplomatiya, beynəlxalq siyasət və regional araşdırmalar sahəsində mütəxəssislər hazırlanır.",
+                        departments: ["Beynəlxalq münasibətlər nəzəriyyəsi", "Diplomatiya tarixi", "Regional araşdırmalar", "Siyasi elmlər"],
+                        students: 720,
+                        professors: 42
+                    },
+                    {
+                        name: "Sosial elmlər və psixologiya fakültəsi",
+                        icon: "fa-users",
+                        description: "Sosiologiya, psixologiya, fəlsəfə və sosial iş sahəsində kadrlar yetişdirilir.",
+                        departments: ["Sosiologiya", "Psixologiya", "Fəlsəfə", "Sosial iş"],
+                        students: 680,
+                        professors: 38
+                    },
+                    {
+                        name: "Kitabxanaçılıq-informasiya fakültəsi",
+                        icon: "fa-book",
+                        description: "Kitabxana işi, arxiv işi və informasiya sistemləri sahəsində mütəxəssislər hazırlanır.",
+                        departments: ["Kitabxanaşünaslıq", "Arxivşünaslıq", "İnformasiya sistemləri", "Biblioqrafiya"],
+                        students: 420,
+                        professors: 25
+                    }
+                ]
+            },
+
+            // Korpus 3 - 3-cü Korpus (Dəqiq Elmlər və İT)
+            3: {
+                name: "3-cü Korpus",
+                description: "Dəqiq Elmlər və İnformasiya Texnologiyaları",
+                faculties: [
+                    {
+                        name: "Mexanika-riyaziyyat fakültəsi",
+                        icon: "fa-square-root-alt",
+                        description: "Riyaziyyatın fundamental sahələri - cəbr, riyazi analiz, həndəsə və diferensial tənliklər üzrə mütəxəssislər hazırlanır.",
+                        departments: ["Cəbr və həndəsə", "Riyazi analiz", "Diferensial tənliklər", "Ehtimal nəzəriyyəsi"],
+                        students: 650,
+                        professors: 42
+                    },
+                    {
+                        name: "Tətbiqi riyaziyyat və kibernetika fakültəsi",
+                        icon: "fa-robot",
+                        description: "Tətbiqi riyaziyyat, optimallaşdırma, süni intellekt və kibernetika sahəsində innovativ kadrlar yetişdirilir.",
+                        departments: ["Tətbiqi riyaziyyat", "Optimallaşdırma və optimal idarəetmə", "Kibernetika", "Süni intellekt"],
+                        students: 780,
+                        professors: 48
+                    },
+                    {
+                        name: "İnformasiya texnologiyaları və proqramlaşdırma fakültəsi",
+                        icon: "fa-laptop-code",
+                        description: "Proqram mühəndisliyi, verilənlər bazası, şəbəkə texnologiyaları və kibertəhlükəsizlik sahəsində İT mütəxəssisləri hazırlanır.",
+                        departments: ["Proqram mühəndisliyi", "Verilənlər bazası sistemləri", "Kompüter şəbəkələri", "Kibertəhlükəsizlik"],
+                        students: 1050,
+                        professors: 55
+                    },
+                    {
+                        name: "Kompüter elmləri fakültəsi",
+                        icon: "fa-microchip",
+                        description: "Kompüter elmləri, alqoritmlər, maşın öyrənməsi və böyük verilənlərin analizi sahəsində elmi kadrlar yetişdirilir.",
+                        departments: ["Alqoritmlər və proqramlaşdırma", "Maşın öyrənməsi", "Böyük verilənlər", "Kompüter görüntüsü"],
+                        students: 920,
+                        professors: 52
+                    },
+                    {
+                        name: "Rəqəmsal iqtisadiyyat və biznes analitikası fakültəsi",
+                        icon: "fa-chart-bar",
+                        description: "Rəqəmsal transformasiya, biznes analitikası və fintech sahəsində müasir mütəxəssislər hazırlanır.",
+                        departments: ["Rəqəmsal iqtisadiyyat", "Biznes analitikası", "Fintech", "E-ticarət"],
+                        students: 680,
+                        professors: 38
+                    }
+                ]
+            }
+        };
+
+        // ====================================
+        // CURRENT KORPUS - Change this number (0-3) to display different korpus by default
+        // ====================================
+        let currentKorpus = 0;
+
+        // ====================================
+        // Functions
+        // ====================================
+        function showKorpus(korpusNumber) {
+            currentKorpus = korpusNumber;
+
+            // Update tabs
+            document.querySelectorAll('.korpus-tab').forEach((tab, index) => {
+                tab.classList.remove('active');
+                if (index === korpusNumber) {
+                    tab.classList.add('active');
+                }
+            });
+
+            // Update content visibility
+            document.querySelectorAll('.korpus-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            document.getElementById(`korpus-${korpusNumber}`).classList.add('active');
+
+            // Populate faculties
+            populateFaculties(korpusNumber);
+        }
+
+        function populateFaculties(korpusNumber) {
+            const data = korpusData[korpusNumber];
+            const grid = document.getElementById(`faculty-grid-${korpusNumber}`);
+
+            if (!grid || grid.hasChildNodes()) return; // Already populated
+
+            data.faculties.forEach((faculty, index) => {
+                const card = document.createElement('div');
+                card.className = 'faculty-card';
+                card.innerHTML = `
+                    <div class="faculty-card-header">
+                        <div class="faculty-icon">
+                            <i class="fas ${faculty.icon}"></i>
+                        </div>
+                        <h3>${faculty.name}</h3>
+                    </div>
+                    <div class="faculty-card-body">
+                        <p>${faculty.description}</p>
+                        <div class="faculty-stats">
+                            <div class="faculty-stat">
+                                <div class="faculty-stat-value">${faculty.students}</div>
+                                <div class="faculty-stat-label">Tələbə</div>
+                            </div>
+                            <div class="faculty-stat">
+                                <div class="faculty-stat-value">${faculty.professors}</div>
+                                <div class="faculty-stat-label">Professor</div>
+                            </div>
+                            <div class="faculty-stat">
+                                <div class="faculty-stat-value">${faculty.departments.length}</div>
+                                <div class="faculty-stat-label">Kafedra</div>
+                            </div>
+                        </div>
+                        <button class="expand-btn" onclick="toggleDetails(this)">
+                            <i class="fas fa-chevron-down"></i> Ətraflı
+                        </button>
+                        <div class="faculty-details">
+                            <h4 style="color: #1a3a5c; margin-bottom: 10px; font-size: 1.1em;">Kafedralar:</h4>
+                            <ul style="padding-left: 20px; color: #444;">
+                                ${faculty.departments.map(dept => `<li style="padding: 5px 0;">${dept}</li>`).join('')}
+                            </ul>
+                        </div>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function toggleDetails(button) {
+            const card = button.closest('.faculty-card');
+            card.classList.toggle('expanded');
+
+            const icon = button.querySelector('i');
+            if (card.classList.contains('expanded')) {
+                icon.className = 'fas fa-chevron-up';
+                button.innerHTML = '<i class="fas fa-chevron-up"></i> Gizlət';
+            } else {
+                icon.className = 'fas fa-chevron-down';
+                button.innerHTML = '<i class="fas fa-chevron-down"></i> Ətraflı';
+            }
+        }
+
+        // ====================================
+        // Initialize - Change the number in showKorpus() to change default view
+        // ====================================
+        document.addEventListener('DOMContentLoaded', function () {
+            showKorpus(currentKorpus);
+        });
+    </script>
+
+    <!-- Kiosk Security Script -->
+    <script>
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'F12' || (e.ctrlKey && e.shiftKey && (e.key === 'I' || e.key === 'J' || e.key === 'C' || e.key === 'K'))) {
+                e.preventDefault();
+                return false;
+            }
+            if (e.ctrlKey && (e.key === '+' || e.key === '=' || e.key === '-' || e.key === '0')) {
+                e.preventDefault();
+                return false;
+            }
+        });
+        document.addEventListener('contextmenu', (e) => {
+            e.preventDefault();
+            return false;
+        });
+    </script>
+    <script src="js/idle-timer.js"></script>
+</body>
+
+</html>
