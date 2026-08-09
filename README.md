@@ -1,25 +1,28 @@
-# Bakı Dövlət Universiteti - İnteraktiv İnformasiya Kiosku
+# BDU Interactive Kiosk
 
-**106 illik zəngin tarixi olan Bakı Dövlət Universiteti haqqında tam funksional, müasir interaktiv məlumat sistemi.**
+A touch-optimized information kiosk for exploring Baku State University facilities, history, and services.
 
-![BDU Logo](images/bdu-logo.png)
+| Field | Value |
+| --- | --- |
+| Focus | Interactive web experience |
+| Status | Active portfolio project |
 
-Bu tətbiq kiosk ekranlarında və toxunma displeylərdə istifadə üçün nəzərdə tutulmuş, tam Azərbaycan dilində hazırlanmış, təmiz HTML/CSS/JavaScript texnologiyaları ilə qurulmuş vahid səhifəli proqramdır.
+## Overview
 
----
+A touch-optimized information kiosk for exploring Baku State University facilities, history, and services.
 
-## 📋 Layihə Haqqında
+## Project details
 
-### 🎯 Əsas Məqsəd
+### Əsas Məqsəd
 Bakı Dövlət Universitetinin 106 illik tarixini, elmi-tədris fəaliyyətini, kampus həyatını və müasir infrastrukturunu interaktiv şəkildə təqdim edən rəqəmsal məlumat platforması. Sistem kiosk rejiminə optimallaşdırılıb və toxunma ekranlarında istifadə üçün hazırlanıb.
 
-### 🏛️ Texnoloji Yanaşma
+### Texnoloji Yanaşma
 - **Vanilla Stack**: Framework-suz təmiz HTML5, CSS3 və JavaScript
 - **Single Page Application**: Bütün səhifələr eyni HTML faylında div əsaslı görünüş sistemi
 - **Kiosk Optimallaşdırılması**: Avtomatik geri dönüş, toxunma jestləri, tam ekran rejim
 - **Performans**: Lazy loading, CSS animasiyaları, minimal payload (~3.6MB)
 
-### 📐 Arxitektur Prinsiplər
+### Arxitektur Prinsiplər
 1. **Vahid Səhifə Arxitekturu**: Bütün məzmun `index.html`-də `.page` divlər kimi
 2. **Görünüş Sistemli Naviqasiya**: `showPage()` funksiyası ilə səhifə keçidləri
 3. **Mərkəzi Vəziyyət İdarəetməsi**: Global `app` obyekti ilə state management
@@ -27,9 +30,9 @@ Bakı Dövlət Universitetinin 106 illik tarixini, elmi-tədris fəaliyyətini, 
 
 ---
 
-## ✨ Əsas Funksiyalar və Səhifələr
+## Əsas Funksiyalar və Səhifələr
 
-### 🏠 Ana Səhifə
+### Ana Səhifə
 **Mərkəzi Hub**: 6 əsas naviqasiya bölməsi və 2 yan panel
 - BDU loqosu və rəsmi başlıq dizaynı
 - Heydər Əliyev sitatı və fotosu ilə xüsusi bölmə
@@ -37,21 +40,21 @@ Bakı Dövlət Universitetinin 106 illik tarixini, elmi-tədris fəaliyyətini, 
 
 **Naviqasiya Strukturu**:
 ```
-┌─────────────────────────────────────────┐
-│  [Kampus və Tədris Binaları] (Sol yan)  │
-├─────────────────────────────────────────┤
-│  • BDU-nun Tarixi                       │
-│  • Heydər Əliyev və BDU                 │
-│  • Azərbaycan Prezidenti və BDU         │
-│  • BDU-nun Reytinqlərdə Mövqeyi         │
-│  • Rəqəmlər və Faktlar                  │
-│  • İnnovasiya                           │
-├─────────────────────────────────────────┤
-│  [Fakültələr] (Sağ yan)                 │
-└─────────────────────────────────────────┘
+
+  [Kampus və Tədris Binaları] (Sol yan)
+
+  • BDU-nun Tarixi
+  • Heydər Əliyev və BDU
+  • Azərbaycan Prezidenti və BDU
+  • BDU-nun Reytinqlərdə Mövqeyi
+  • Rəqəmlər və Faktlar
+  • İnnovasiya
+
+  [Fakültələr] (Sağ yan)
+
 ```
 
-### 📜 BDU-nun Tarixi Səhifəsi
+### BDU-nun Tarixi Səhifəsi
 **Əhatəli Tarix Dokumentasiyası**: 1919-2024
 
 **Tab Sistemi** (6 əsas bölmə):
@@ -59,7 +62,7 @@ Bakı Dövlət Universitetinin 106 illik tarixini, elmi-tədris fəaliyyətini, 
    - İllik əsas hadisələr
    - Rektor və rəhbərlərin təyinatları
    - Struktur dəyişiklikləri
-   
+
 2. **Təsis Edilməsi**: 1919-ci il detallı tarix
    - Azərbaycan Xalq Cümhuriyyəti dövründə qurulma
    - İlk professorlar və tələbələr
@@ -95,13 +98,13 @@ Bakı Dövlət Universitetinin 106 illik tarixini, elmi-tədris fəaliyyətini, 
 
 **Statistika Kartları**:
 ```
-┌─────────┬─────────┬─────────┬──────────┐
-│  106 İl │ 16 Fak. │ 56 İxt. │ 20,000+  │
-│  Tarix  │         │         │ Tələbə   │
-└─────────┴─────────┴─────────┴──────────┘
+
+  106 İl  16 Fak.  56 İxt.  20,000+
+  Tarix                     Tələbə
+
 ```
 
-### 👨‍🏫 Heydər Əliyev və BDU
+### Heydər Əliyev və BDU
 **Ümummilli Lider və Universitet**: Xüsusi bölmə
 
 **Məzmun**:
@@ -120,7 +123,7 @@ Bakı Dövlət Universitetinin 106 illik tarixini, elmi-tədris fəaliyyətini, 
 - Tələbələrlə görüşlər
 - Rəsmi diplomların təqdim olunması
 
-### 🇦🇿 Azərbaycan Prezidenti və BDU
+### Azərbaycan Prezidenti və BDU
 **Prezident İlham Əliyev və Universitet İlişkiləri**
 
 **Əsas Mövzular**:
@@ -137,7 +140,7 @@ Bakı Dövlət Universitetinin 106 illik tarixini, elmi-tədris fəaliyyətini, 
 - Yeni binalarınşılışları
 - Tələbə və professor-müəllimlərlə görüşlər
 
-### 🏆 BDU-nun Reytinqlərdə Mövqeyi
+### BDU-nun Reytinqlərdə Mövqeyi
 **Beynəlxalq Tanınma və Nailiyyətlər**
 
 **Reytinq Göstəriciləri**:
@@ -157,7 +160,7 @@ Bakı Dövlət Universitetinin 106 illik tarixini, elmi-tədris fəaliyyətini, 
 - Beynəlxalq əməkdaşlıq xəritəsi
 - Tələbə və kadr statistikaları
 
-### 📊 Rəqəmlər və Faktlar
+### Rəqəmlər və Faktlar
 **BDU Barədə Əsas Statistika**
 
 **Akademik Göstəricilər**:
@@ -180,7 +183,7 @@ Bakı Dövlət Universitetinin 106 illik tarixini, elmi-tədris fəaliyyətini, 
 - "Eko Məkan" yaşıl kompleks
 - İdman kompleksləri və stadion
 
-### 💡 İnnovasiya Səhifəsi
+### İnnovasiya Səhifəsi
 **Müasir Texnologiya və Elmi Tədqiqatlar**
 
 **Əsas istiqamətlər**:
@@ -208,12 +211,12 @@ Bakı Dövlət Universitetinin 106 illik tarixini, elmi-tədris fəaliyyətini, 
    - Mikroyosun bioreaktorları
    - Ağıllı bina sistemləri
 
-### 🏫 Fakültələr (Ayrıca HTML)
+### Fakültələr (Ayrıca HTML)
 **16 Fakültənin Əhatəli Siyahısı**: `fakulteler.html`
 
 **Fakültə Strukturu**:
 - Mexanika-Riyaziyyat
-- Fizika  
+- Fizika
 - Kimya
 - Biologiya
 - Tətbiqi Riyaziyyat və Kibernetika
@@ -235,7 +238,7 @@ Bakı Dövlət Universitetinin 106 illik tarixini, elmi-tədris fəaliyyətini, 
 - Məzun statistikaları
 - Elmi fəaliyyət sahələri
 
-### 🗺️ İnteraktiv Kampus Xəritəsi
+### İnteraktiv Kampus Xəritəsi
 **SVG Əsaslı Canlı Xəritə**: `campus-map.html`
 
 **Xüsusiyyətlər**:
@@ -276,7 +279,7 @@ DATA_VERSION = '2026-01-13-v1'
 
 ---
 
-## 🎨 Dizayn Sistemi
+## Dizayn Sistemi
 
 ### Rəng Palitri
 BDU-nun brend identikliyi əsasında CSS Custom Properties:
@@ -287,12 +290,12 @@ BDU-nun brend identikliyi əsasında CSS Custom Properties:
   --primary-blue: #1a3a5c;      /* BDU korporativ göy */
   --secondary-blue: #2d5a8c;    /* İkincil göy ton */
   --accent-gold: #d4af37;       /* Akademik qızıl */
-  
+
   /* Funksional Rənglər */
   --success-green: #48bb78;     /* Müsbət əməliyyatlar */
   --danger-red: #e53e3e;        /* Silinmə/xəbərdarlıq */
   --warning-yellow: #f6e05e;    /* Diqqət məlumatları */
-  
+
   /* Arxa Plan və Mətn */
   --bg-light: #f5f7fa;          /* Açıq arxa plan */
   --bg-gradient-start: #f5f7fa; /* Gradient başlanğıc */
@@ -442,8 +445,8 @@ box-shadow: 0 4px 20px rgba(212,175,55,0.3);
 
 ```html
 <!-- ARIA Nümunələri -->
-<button 
-  aria-label="Ana səhifəyə qayıt" 
+<button
+  aria-label="Ana səhifəyə qayıt"
   aria-current="page"
   role="button">
   Ana Səhifə
@@ -452,7 +455,7 @@ box-shadow: 0 4px 20px rgba(212,175,55,0.3);
 
 ---
 
-## 🚀 Texniki Xüsusiyyətlər
+## Texniki Xüsusiyyətlər
 
 ### Carousel (Karusel) Sistemi
 **Universal, Çoxsəhifəli qalereyalar**: 6 səhifədə istifadə olunur
@@ -497,15 +500,15 @@ touchstart → touchend → handleSwipe()
     </div>
     <!-- More slides -->
   </div>
-  
+
   <div class="carousel-counter">
-    <span class="current-slide">1</span> / 
+    <span class="current-slide">1</span> /
     <span class="total-slides">36</span>
   </div>
-  
+
   <button class="carousel-control prev">...</button>
   <button class="carousel-control next">...</button>
-  
+
   <div class="carousel-indicators">
     <span class="indicator active"></span>
     <!-- More indicators -->
@@ -520,19 +523,19 @@ function showPage(pageId) {
   // 1. Hide all pages
   document.querySelectorAll('.page')
     .forEach(p => p.classList.remove('active'));
-  
+
   // 2. Show target page
   document.getElementById(pageId)
     .classList.add('active');
-  
+
   // 3. Update state
   app.previousPage = app.currentPage;
   app.currentPage = pageId;
-  
+
   // 4. Reset timers and scroll
   window.scrollTo({top: 0, behavior: 'smooth'});
   resetAutoReturnTimer();
-  
+
   // 5. Initialize page-specific features
   if (pageId === 'eco-page') initializeCarousel();
 }
@@ -553,7 +556,7 @@ const app = {
 ```javascript
 function resetAutoReturnTimer() {
   clearTimeout(app.autoReturnTimeout);
-  
+
   if (app.currentPage !== 'main-page') {
     app.autoReturnTimeout = setTimeout(() => {
       console.log('Auto-return due to inactivity');
@@ -574,12 +577,12 @@ events.forEach(event => {
 ```javascript
 document.addEventListener('keydown', (e) => {
   // ESC və ya Backspace → Ana səhifə
-  if ((e.key === 'Escape' || e.key === 'Backspace') 
+  if ((e.key === 'Escape' || e.key === 'Backspace')
       && app.currentPage !== 'main-page') {
     e.preventDefault();
     showPage('main-page');
   }
-  
+
   // Carousel controls (səhifə-spesifik)
   if (e.key === 'ArrowLeft') moveSlide(app.currentPage, -1);
   if (e.key === 'ArrowRight') moveSlide(app.currentPage, 1);
@@ -596,16 +599,16 @@ function openHistoryTab(event, tabId) {
       content.classList.remove('active');
       content.style.display = 'none';
     });
-  
+
   // 2. Remove active from all buttons
   document.querySelectorAll('.history-tab')
     .forEach(button => button.classList.remove('active'));
-  
+
   // 3. Show selected tab
   const selectedTab = document.getElementById(tabId);
   selectedTab.style.display = 'block';
   setTimeout(() => selectedTab.classList.add('active'), 10);
-  
+
   // 4. Activate button
   event.currentTarget.classList.add('active');
 }
@@ -650,7 +653,7 @@ if ('IntersectionObserver' in window) {
       }
     });
   });
-  
+
   document.querySelectorAll('img[data-src]')
     .forEach(img => imageObserver.observe(img));
 }
@@ -708,13 +711,13 @@ animatedElements.forEach(el => observer.observe(el));
 ```javascript
 function animateCounters() {
   const counters = document.querySelectorAll('.stat-number');
-  
+
   counters.forEach(counter => {
     const target = parseInt(counter.textContent.replace(/[^0-9]/g, ''));
     const duration = 2000;
     const step = target / (duration / 16);  // 60fps
     let current = 0;
-    
+
     const updateCounter = () => {
       current += step;
       if (current < target) {
@@ -724,7 +727,7 @@ function animateCounters() {
         counter.textContent = target.toLocaleString('az-AZ');
       }
     };
-    
+
     // Intersection Observer ilə başlat
     const observer = new IntersectionObserver((entries) => {
       if (entries[0].isIntersecting) {
@@ -812,7 +815,7 @@ function loadBuildingsData() {
 function renderBuilding(building) {
   const svg = document.getElementById('mapOverlay');
   const {type, x, y, width, height, cx, cy, r, points} = building.shape;
-  
+
   let element;
   switch(type) {
     case 'rect':
@@ -833,97 +836,97 @@ function renderBuilding(building) {
       element.setAttribute('points', points);
       break;
   }
-  
+
   element.classList.add('building-shape');
   element.dataset.buildingId = building.id;
   element.addEventListener('click', () => showBuildingModal(building));
-  
+
   svg.appendChild(element);
 }
 ```
 
 ---
 
-## 📁 Fayl və Qovluq Strukturu
+## Fayl və Qovluq Strukturu
 
 ```
 kiosk-1/
-├── index.html                    # Ana HTML fayl (vahid səhifə)
-├── campus-map.html               # İnteraktiv kampus xəritəsi
-├── fakulteler.html               # Fakültələr səhifəsi
-├── korpus.html                   # Korpuslar səhifəsi (istifadə edilmir)
-├── README.md                     # Bu fayl - layihə dokumentasiyası
-├── SHOWCASE.md                   # Layihə vitrin məlumatları
-├── EXPANSION_STATUS_VISUAL.txt   # Genişləndirmə statusu
-│
-├── css/                          # Stil faylları
-│   ├── style.css                 # Əsas CSS (22KB)
-│   ├── fonts.css                 # Font tərifləri
-│   ├── fontawesome.min.css       # FontAwesome əsas
-│   └── fontawesome/
-│       ├── all.min.css
-│       └── webfonts/             # Icon fontları
-│
-├── js/                           # JavaScript faylları
-│   ├── main.js                   # Əsas JS məntiq (14KB)
-│   ├── carousel.js               # Carousel funksiyaları
-│   └── dynamic-carousel.js       # Dinamik carousel (əlavə)
-│
-├── static/                       # Kampus xəritəsi statik faylları
-│   ├── campus-map.css            # Xəritə stil
-│   ├── campus-map.js             # Xəritə məntiq
-│   ├── images/
-│   │   ├── campus-map.png        # Əsas xəritə şəkli
-│   │   ├── eco/                  # Eko Məkan şəkilləri
-│   │   ├── kitab_evi/            # Kitab Evi şəkilləri
-│   │   ├── stadion/              # Stadion şəkilləri
-│   │   ├── tetym/                # TETYM şəkilləri
-│   │   └── xari-bulbul/          # Xarı Bülbül şəkilləri
-│   └── videos/
-│       ├── xari-bulbul.webm      # Xarı Bülbül videosu
-│       └── abide.webm            # Abidə videosu (commented)
-│
-├── images/                       # Əsas şəkil qovluğu (~3.5MB)
-│   ├── bdu-logo.png              # BDU loqosu (raster)
-│   ├── gerb.png                  # Azərbaycan gerbi
-│   ├── 106 il.png                # Yubiley loqosu
-│   │
-│   ├── history/                  # Tarix səhifəsi (36 şəkil)
-│   │   ├── 0.jpg, 1.jpg, 2.jpg, 3.jpg
-│   │   ├── İlk diplom.png
-│   │   ├── ilk rektor.png
-│   │   └── ... (daha 30+ tarixi foto)
-│   │
-│   ├── heyder-aliyev/            # Heydər Əliyev səhifəsi (22 şəkil)
-│   │   ├── 1.jpg ... 22.jpg
-│   │   ├── backup/               # Yedək şəkillər
-│   │   └── nonjpg/               # PNG/alternatif formatlar
-│   │
-│   ├── prezident/                # Prezident səhifəsi (20+ şəkil)
-│   │   ├── 1.jpg ... 20.jpg
-│   │   ├── backup/
-│   │   └── non-jpg/
-│   │
-│   ├── tetym/                    # TETYM laboratoriya (12 şəkil)
-│   │   ├── 1.jpeg ... 13.webp
-│   │   └── ... (robotika, AI, IoT)
-│   │
-│   ├── eco/                      # Eko Məkan (19 şəkil)
-│   │   ├── 1.jpg ... 19.jpg
-│   │   └── ... (yaşıl kampus, enerji, hidroponik)
-│   │
-│   ├── Achievements/             # Nailiyyətlər qalereya
-│   ├── clean-charge/             # Təmiz enerji layihəsi
-│   ├── drl/                      # DRL laboratoriyası
-│   ├── kitab_evi/                # Kitab Evi fotoları
-│   └── stadion/                  # Stadion kompleksi
-│
-├── icons/                        # Xüsusi ikonlar
-│   ├── kampus_ve_tedris_binalari.png
-│   └── fakulteler.png
-│
-├── fonts/                        # Lokal fontlar (optional)
-└── webfonts/                     # FontAwesome web fontları
+ index.html                    # Ana HTML fayl (vahid səhifə)
+ campus-map.html               # İnteraktiv kampus xəritəsi
+ fakulteler.html               # Fakültələr səhifəsi
+ korpus.html                   # Korpuslar səhifəsi (istifadə edilmir)
+ README.md                     # Bu fayl - layihə dokumentasiyası
+ SHOWCASE.md                   # Layihə vitrin məlumatları
+ EXPANSION_STATUS_VISUAL.txt   # Genişləndirmə statusu
+
+ css/                          # Stil faylları
+    style.css                 # Əsas CSS (22KB)
+    fonts.css                 # Font tərifləri
+    fontawesome.min.css       # FontAwesome əsas
+    fontawesome/
+        all.min.css
+        webfonts/             # Icon fontları
+
+ js/                           # JavaScript faylları
+    main.js                   # Əsas JS məntiq (14KB)
+    carousel.js               # Carousel funksiyaları
+    dynamic-carousel.js       # Dinamik carousel (əlavə)
+
+ static/                       # Kampus xəritəsi statik faylları
+    campus-map.css            # Xəritə stil
+    campus-map.js             # Xəritə məntiq
+    images/
+       campus-map.png        # Əsas xəritə şəkli
+       eco/                  # Eko Məkan şəkilləri
+       kitab_evi/            # Kitab Evi şəkilləri
+       stadion/              # Stadion şəkilləri
+       tetym/                # TETYM şəkilləri
+       xari-bulbul/          # Xarı Bülbül şəkilləri
+    videos/
+        xari-bulbul.webm      # Xarı Bülbül videosu
+        abide.webm            # Abidə videosu (commented)
+
+ images/                       # Əsas şəkil qovluğu (~3.5MB)
+    bdu-logo.png              # BDU loqosu (raster)
+    gerb.png                  # Azərbaycan gerbi
+    106 il.png                # Yubiley loqosu
+
+    history/                  # Tarix səhifəsi (36 şəkil)
+       0.jpg, 1.jpg, 2.jpg, 3.jpg
+       İlk diplom.png
+       ilk rektor.png
+       ... (daha 30+ tarixi foto)
+
+    heyder-aliyev/            # Heydər Əliyev səhifəsi (22 şəkil)
+       1.jpg ... 22.jpg
+       backup/               # Yedək şəkillər
+       nonjpg/               # PNG/alternatif formatlar
+
+    prezident/                # Prezident səhifəsi (20+ şəkil)
+       1.jpg ... 20.jpg
+       backup/
+       non-jpg/
+
+    tetym/                    # TETYM laboratoriya (12 şəkil)
+       1.jpeg ... 13.webp
+       ... (robotika, AI, IoT)
+
+    eco/                      # Eko Məkan (19 şəkil)
+       1.jpg ... 19.jpg
+       ... (yaşıl kampus, enerji, hidroponik)
+
+    Achievements/             # Nailiyyətlər qalereya
+    clean-charge/             # Təmiz enerji layihəsi
+    drl/                      # DRL laboratoriyası
+    kitab_evi/                # Kitab Evi fotoları
+    stadion/                  # Stadion kompleksi
+
+ icons/                        # Xüsusi ikonlar
+    kampus_ve_tedris_binalari.png
+    fakulteler.png
+
+ fonts/                        # Lokal fontlar (optional)
+ webfonts/                     # FontAwesome web fontları
 ```
 
 ### Fayl Ölçüləri və Performans
@@ -933,7 +936,7 @@ CSS:     ~22KB  (style.css minified)
 JS:      ~14KB  (main.js)
 Images: ~3.5MB  (200+ foto və vizual)
 Fonts:   ~500KB (Inter, FontAwesome)
-─────────────────
+
 TOTAL:  ~4.2MB  (ilk yükləmə)
 ```
 
@@ -944,7 +947,7 @@ TOTAL:  ~4.2MB  (ilk yükləmə)
 
 ---
 
-## 🌐 İstifadə Təlimatları
+## İstifadə Təlimatları
 
 ### Lokal Olaraq İşə Salma
 
@@ -1052,7 +1055,7 @@ app.autoReturnDelay = 300000;  // 5 dəqiqə
 
 ---
 
-## 🔧 İnkişaf və Redaktə
+## İnkişaf və Redaktə
 
 ### Yeni Səhifə Əlavə Etmə
 
@@ -1066,7 +1069,7 @@ app.autoReturnDelay = 300000;  // 5 dəqiqə
     </button>
     <h2>Yeni Səhifə Başlığı</h2>
   </div>
-  
+
   <div class="page-content">
     <!-- Məzmun buraya -->
   </div>
@@ -1108,17 +1111,17 @@ app.autoReturnDelay = 300000;  // 5 dəqiqə
       </div>
       <!-- Daha çox slide -->
     </div>
-    
+
     <div class="carousel-counter">
-      <span class="current-slide">1</span> / 
+      <span class="current-slide">1</span> /
       <span class="total-slides">10</span>
     </div>
-    
-    <button class="carousel-control prev" 
+
+    <button class="carousel-control prev"
             onclick="moveSlide('yeni-carousel', -1)">
       <i class="fas fa-chevron-left"></i>
     </button>
-    <button class="carousel-control next" 
+    <button class="carousel-control next"
             onclick="moveSlide('yeni-carousel', 1)">
       <i class="fas fa-chevron-right"></i>
     </button>
@@ -1197,7 +1200,7 @@ const app = {
 
 ---
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### Problem: Şəkillər yüklənmir
 **Həll**:
@@ -1254,7 +1257,7 @@ document.addEventListener('keydown', (e) => {
 
 ---
 
-## 📊 Performans və Optimallaşdırma
+## Performans və Optimallaşdırma
 
 ### Ölçü Azaltma
 
@@ -1296,9 +1299,9 @@ uglifyjs js/main.js > js/main.min.js
 ### Lazy Loading Şəkilləri
 ```html
 <!-- data-src istifadə et -->
-<img data-src="images/heavy-image.jpg" 
-     src="images/placeholder.svg" 
-     alt="..." 
+<img data-src="images/heavy-image.jpg"
+     src="images/placeholder.svg"
+     alt="..."
      loading="lazy">
 ```
 
@@ -1308,7 +1311,7 @@ uglifyjs js/main.js > js/main.min.js
 
 ---
 
-## 🚢 Dərc (Deployment)
+## Dərc (Deployment)
 
 ### Statik Hosting Platformaları
 
@@ -1360,18 +1363,18 @@ server {
   server_name bdu-kiosk.az;
   root /var/www/bdu-kiosk;
   index index.html;
-  
+
   # Caching
   location ~* \.(jpg|jpeg|png|gif|ico|svg)$ {
     expires 30d;
     add_header Cache-Control "public, immutable";
   }
-  
+
   location ~* \.(css|js)$ {
     expires 7d;
     add_header Cache-Control "public";
   }
-  
+
   # Gzip
   gzip on;
   gzip_types text/css application/javascript image/svg+xml;
@@ -1400,14 +1403,14 @@ docker run -d -p 80:80 bdu-kiosk
 
 ---
 
-## 📝 Gələcək Təkmilləşdirmələr
+## Gələcək Təkmilləşdirmələr
 
 ### Planlaşdırılan Funksiyalar
 - [ ] **Video İnteqrasiyası**: BDU təqdimat videoları, TETYM layihə görüntüləri
 - [ ] **Çoxdilli Dəstək**: Azərbaycan, İngilis, Rus dilləri
 - [ ] **QR Kod Sistemi**: Mobil cihazlara məlumat köçürmə
 - [ ] **Səsli Bələdçi**: Audio guide funksiyası
-- [ ] **Virtual Tur**: 360° panorama görüntülər
+- [ ] **Virtual Tur**: 360 panorama görüntülər
 - [ ] **Canlı Statistika**: Real-time tələbə/müəllim sayı API-dən
 - [ ] **Tələbə Həyatı Səhifəsi**: Klub, idman, mədəni fəaliyyətlər
 - [ ] **Qəbul Prosesi**: Abituriyent üçün addım-addım bələdçi
@@ -1422,7 +1425,7 @@ docker run -d -p 80:80 bdu-kiosk
 
 ---
 
-## 🤝 Töhfə Vermək
+## Töhfə Vermək
 
 ### Kod Standartları
 - **JavaScript**: ES6+ sintaksis, camelCase naming
@@ -1439,10 +1442,10 @@ docker run -d -p 80:80 bdu-kiosk
 
 ---
 
-## 📞 Əlaqə və Dəstək
+## Əlaqə və Dəstək
 
 **Layihə Müəllifi**: Ali Hasanov
-**Email**: ali@example.com  
+**Email**: ali@example.com
 **Website**: [ali-hasanov.com](https://ali-hasanov.com)
 
 **BDU Rəsmi**:
@@ -1452,13 +1455,13 @@ docker run -d -p 80:80 bdu-kiosk
 
 ---
 
-## 📄 Lisenziya
+## License
 
 Bu layihə MIT lisenziyası altında paylanır. Ətraflı məlumat üçün [LICENSE](LICENSE) faylına baxın.
 
 ---
 
-## 🙏 Təşəkkürlər
+## Təşəkkürlər
 
 - **Bakı Dövlət Universiteti** - məzmun və vizual materiallar üçün
 - **FontAwesome** - ikonlar kitabxanası
@@ -1468,13 +1471,13 @@ Bu layihə MIT lisenziyası altında paylanır. Ətraflı məlumat üçün [LICE
 
 ---
 
-**Versiya**: 2.0.0  
-**Son Yeniləmə**: 19 Yanvar 2026  
-**Status**: ✅ Production Ready
+**Versiya**: 2.0.0
+**Son Yeniləmə**: 19 Yanvar 2026
+**Status**:  Production Ready
 
-**🎓 Bakı Dövlət Universiteti - 106 İllik Tarix, Daimi İnkişaf**
+**Bakı Dövlət Universiteti - 106 İllik Tarix, Daimi İnkişaf**
 
-## 🌐 İstifadə Təlimatları
+## İstifadə Təlimatları
 
 ### Brauzerdə Açmaq
 1. `index.html` faylını brauzerdə açın
@@ -1487,15 +1490,15 @@ Bu layihə MIT lisenziyası altında paylanır. Ətraflı məlumat üçün [LICE
 - 3 dəqiqə qeyri-aktivlikdən sonra avtomatik olaraq ana səhifəyə qayıdacaq
 - Sağ klik və digər kontekst menyuları deaktiv edilib
 
-## 📝 Gələcək Təkmilləşdirmələr
+## Gələcək Təkmilləşdirmələr
 
-### ✅ Tamamlanmış Funksiyalar
-1. ~~**Real Şəkillər**~~ - ✅ TAMAMLANdı:
-   - ✅ BDU loqosu (SVG format)
-   - ✅ TETYM laboratoriya şəkilləri  
-   - ✅ Kampus şəkilləri
-   - ✅ Eko Məkan görüntüləri
-   - ✅ Tarix səhifəsi şəkilləri
+### Tamamlanmış Funksiyalar
+1. ~~**Real Şəkillər**~~ -  TAMAMLANdı:
+   - BDU loqosu (SVG format)
+   - TETYM laboratoriya şəkilləri
+   - Kampus şəkilləri
+   - Eko Məkan görüntüləri
+   - Tarix səhifəsi şəkilləri
 
 ### Planlaşdırılan Funksiyalar
 1. **Video İnteqrasiyası**:
@@ -1522,7 +1525,7 @@ Bu layihə MIT lisenziyası altında paylanır. Ətraflı məlumat üçün [LICE
    - Ətraflı məlumat üçün QR kodlar
    - Mobil cihazlara keçid
 
-## 🎠 Carousel Xüsusiyyətləri (Eko Məkan)
+## Carousel Xüsusiyyətləri (Eko Məkan)
 
 ### Şəkillər
 1. **eco5.jpg** - Günəş panelləri və greenhouse sistemi
@@ -1544,20 +1547,20 @@ Bu layihə MIT lisenziyası altında paylanır. Ətraflı məlumat üçün [LICE
 - Loop continuously
 - Responsive design
 
-## 🔧 Texniki Detallar
+## Texniki Detallar
 
 ### Brauzer Dəstəyi
-- Chrome/Edge: ✅ (tövsiyə olunur)
-- Firefox: ✅
-- Safari: ✅
-- Opera: ✅
+- Chrome/Edge:  (tövsiyə olunur)
+- Firefox:
+- Safari:
+- Opera:
 
 ### Performans
 - Yüklənmə vaxtı: <3 saniyə (şəkillərlə)
 - Səhifə keçid vaxtı: ~300ms
 - Animasiya: 60 FPS
 - HTML: 28KB
-- CSS: 22KB  
+- CSS: 22KB
 - JavaScript: 14KB
 - Şəkillər: ~3.5MB (8 fayl)
 - Ümumi ölçü: ~3.6MB
@@ -1568,7 +1571,7 @@ Bu layihə MIT lisenziyası altında paylanır. Ətraflı məlumat üçün [LICE
 - Kritik səhifələrin preload edilməsi
 - Debounce və throttle texnikaları
 
-## 👨‍💻 Developer Qeydləri
+## Developer Qeydləri
 
 ### Şəkil Əlavə Etmək
 Şəkil əlavə etmək üçün:
@@ -1594,7 +1597,7 @@ Bütün rənglər CSS-də CSS Variables kimi təyin olunub:
 }
 ```
 
-## 📊 Data Modeli
+## Data Modeli
 
 Hazırda tətbiq statik məlumatlarla işləyir. Gələcəkdə Table API-dən istifadə edərək dinamik məlumat sistemini əlavə etmək planlaşdırılır.
 
@@ -1608,21 +1611,21 @@ tables: {
 }
 ```
 
-## 🌍 Dərc (Deployment)
+## Dərc (Deployment)
 
 Tətbiqi dərc etmək üçün **Publish** tabından istifadə edin. Publish tab avtomatik olaraq tətbiqi serverə yükləyəcək və sizə canlı URL verəcək.
 
-### Test Nəticələri ✅
+### Test Nəticələri
 
 Tətbiq uğurla test edilmişdir:
-- ✅ Bütün səhifələr işləyir
-- ✅ Şəkillər düzgün yüklənir
-- ✅ Naviqasiya düzgün işləyir
-- ✅ JavaScript funksiyaları aktiv
-- ✅ Avtomatik geri dönüş (180 saniyə)
-- ✅ Konsol xətaları yoxdur
+- Bütün səhifələr işləyir
+- Şəkillər düzgün yüklənir
+- Naviqasiya düzgün işləyir
+- JavaScript funksiyaları aktiv
+- Avtomatik geri dönüş (180 saniyə)
+- Konsol xətaları yoxdur
 
-## 📞 Əlaqə
+## Əlaqə
 
 **Layihə**: BDU İnformasiya Kiosku
 **Hazırlayan**: Ali Hasanov (ali-hasanov.com)
@@ -1631,7 +1634,7 @@ Tətbiq uğurla test edilmişdir:
 
 ---
 
-## 🎓 BDU Haqqında
+## BDU Haqqında
 
 Bakı Dövlət Universiteti 1919-cu ildə təsis edilmiş, 106 illik tarixə malik Azərbaycanın ən nüfuzlu ali təhsil müəssisəsidir. Müsəlman Şərqində ilk Avropa tipli universitet olan BDU, bu gün 16 fakültə, 56 ixtisas və 20,000-dən çox tələbə ilə regionun aparıcı elmi-təhsil mərkəzidir.
 
@@ -1644,26 +1647,37 @@ Bakı Dövlət Universiteti 1919-cu ildə təsis edilmiş, 106 illik tarixə mal
 
 ---
 
-**Versiya**: 2.0.0  
-**Son Yeniləmə**: 2025  
-**Status**: ✅ Tam Hazır və İşlək
+**Versiya**: 2.0.0
+**Son Yeniləmə**: 2025
+**Status**:  Tam Hazır və İşlək
 
-## 🆕 Yeni Xüsusiyyətlər (v2.0.0)
+## Yeni Xüsusiyyətlər (v2.0.0)
 
-- ✅ **İnteraktiv Carousel** - Eko Məkan səhifəsində 3 şəkilli qalereyası
-- ✅ **Avtomatik Slide Show** - 5 saniyəlik avtomatik keçidlər
-- ✅ **Touch/Swipe Dəstəyi** - Toxunma ekranlar üçün optimallaşdırılmış
-- ✅ **Klaviatura Naviqasiyası** - Ox düymələri ilə idarəetmə
-- ✅ **Visual İndikatorlar** - Naviqasiya düymələri və nöqtə göstəriciləri
+- **İnteraktiv Carousel** - Eko Məkan səhifəsində 3 şəkilli qalereyası
+- **Avtomatik Slide Show** - 5 saniyəlik avtomatik keçidlər
+- **Touch/Swipe Dəstəyi** - Toxunma ekranlar üçün optimallaşdırılmış
+- **Klaviatura Naviqasiyası** - Ox düymələri ilə idarəetmə
+- **Visual İndikatorlar** - Naviqasiya düymələri və nöqtə göstəriciləri
 
-## 📸 Əlavə Edilmiş Şəkillər
+## Əlavə Edilmiş Şəkillər
 
-- ✅ **BDU Loqosu** (SVG format)
-- ✅ **Kampus şəkilləri** (Ana səhifə və Reytinqlər)
-- ✅ **TETYM laboratoriya şəkilləri** (Robotika və texnologiya)
-- ✅ **Tarix səhifəsi şəkli** (BDU tarixi)
-- ✅ **Eko Məkan qalereyası** - 3 carousel şəkli:
+- **BDU Loqosu** (SVG format)
+- **Kampus şəkilləri** (Ana səhifə və Reytinqlər)
+- **TETYM laboratoriya şəkilləri** (Robotika və texnologiya)
+- **Tarix səhifəsi şəkli** (BDU tarixi)
+- **Eko Məkan qalereyası** - 3 carousel şəkli:
   - Günəş panelləri və greenhouse
   - Hidroponic bitkilər
   - Yaşıl məkan və bitkilər
-- ✅ **Tələbə laboratoriya şəkilləri**
+- **Tələbə laboratoriya şəkilləri**
+
+## Repository
+
+```bash
+git clone https://github.com/hasan0v/bdu-interactive-kiosk.git
+cd bdu-interactive-kiosk
+```
+
+## Status
+
+Active portfolio project.
